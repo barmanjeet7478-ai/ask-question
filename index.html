@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudentHub</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            🎓 StudentHub
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#notes">Notes</a>
+            <a href="#questions">Questions</a>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <h1>Student Community</h1>
+
+        <p>
+            Share notes, ask questions and help other students.
+        </p>
+
+        <button onclick="openPostBox()">
+            + Create Post
+        </button>
+
+    </section>
+
+
+    <!-- CREATE POST -->
+
+    <section class="post-box" id="postBox">
+
+        <h2>Create a Post</h2>
+
+        <select id="postType">
+
+            <option value="note">
+                📚 Share Notes
+            </option>
+
+            <option value="question">
+                ❓ Ask Question
+            </option>
+
+        </select>
+
+
+        <input
+            type="text"
+            id="postTitle"
+            placeholder="Enter title"
+        >
+
+
+        <textarea
+            id="postContent"
+            placeholder="Write something..."
+        ></textarea>
+
+
+        <input
+            type="text"
+            id="postAuthor"
+            placeholder="Your name"
+        >
+
+
+        <button onclick="createPost()">
+            Publish Post
+        </button>
+
+    </section>
+
+
+    <!-- SEARCH -->
+
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="🔍 Search notes or questions..."
+            onkeyup="searchPosts()"
+        >
+
+    </section>
+
+
+    <!-- POSTS -->
+
+    <main>
+
+        <h2 class="section-title">
+            Latest Posts
+        </h2>
+
+        <div id="postsContainer">
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 StudentHub | Made for Students
+        </p>
+
+    </footer>
+
+
+    <script src="./main.js"></script>
+
+</body>
+</html>
